@@ -291,7 +291,7 @@ $$('[data-lingua]').forEach(b => b.addEventListener('click', () => { const l = b
     if (!iniziata) return; let r = 0; righe.forEach((b, i) => { if (t >= b[0] - .1) r = i; }); if (r === riga) return; riga = r;
     [[pr, r - 1, 'prec'], [or, r, 'ora'], [po, r + 1, 'poi']].forEach(([e, i, k]) => { const b = righe[i]; e.textContent = b ? b[2] : ''; e.className = k + (b ? ' ' + b[1] : ''); });
   }
-  function errore() { avv.hidden = false; avv.textContent = "Qui l'audio non parte. Apri il file in Chrome o in Safari."; }
+  function errore() { avv.hidden = false; avv.textContent = "Qui l'audio non parte. Prova ad aprire la pagina in Chrome o in Safari."; }
   function parti(t) { iniziata = true; avv.hidden = true; return v.play(t).then(aggiorna).catch(errore); }
   asc.addEventListener('click', () => { if (v.paused) parti(v.ended ? 0 : v.currentTime); else v.pause(); });
   v.on('play', () => { iniziata = true; ap.classList.add('inlinea'); box.classList.add('suona'); scritta.textContent = 'Pausa'; });
