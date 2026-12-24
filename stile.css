@@ -275,7 +275,7 @@ summary{cursor:pointer;min-height:44px;font-weight:650;padding:8px 0;list-style-
   .presenta{margin-top:14px}.presenta h1{font-size:calc(var(--p)*29.4)}
   .ruolo{font-size:26px;margin-top:18px}.riga{font-size:17px;margin-top:8px}
   .azioni{margin-top:16px;font-size:18px}.azioni a{min-height:52px}
-  .dati,.caffe{display:none}
+  .caffe{display:none}.dati{position:relative;left:auto;bottom:auto;margin:14px 0 6px;font-size:16px;line-height:1.5}
   .portatile{--w:calc(var(--p)*150);flex:none;position:relative;width:var(--w);right:auto;top:auto;left:calc((100vw - var(--w)*.9)/2 - var(--m));margin:auto 0 calc(var(--w)*-.40);padding-top:18px}
   .portatile canvas{margin-top:18px}
   #codice{top:calc((100% - 18px)*11/212);height:calc((100% - 18px)*84/212)}#tasti{top:calc((100% - 18px)*114/212);height:calc((100% - 18px)*46/212)}
